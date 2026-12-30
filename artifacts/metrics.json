@@ -1,0 +1,23 @@
+{
+  "dataset_rows_raw": 1515,
+  "dataset_rows_after_cleaning": 1500,
+  "test_split_rows": 300,
+  "best_model": "ridge_regression",
+  "leaderboard": {
+    "ridge_regression": {
+      "r2": 0.9759,
+      "rmse": 1526.06,
+      "mae": 1200.1
+    },
+    "gradient_boosting": {
+      "r2": 0.9748,
+      "rmse": 1561.18,
+      "mae": 1262.93
+    },
+    "random_forest": {
+      "r2": 0.9727,
+      "rmse": 1624.3,
+      "mae": 1303.18
+    }
+  }
+}
