@@ -3,3 +3,8 @@
 "__pycache__/" 
 "*.pyc" 
 ".env" 
+".venv/" 
+"venv/" 
+"__pycache__/" 
+"frontend/node_modules/" 
+".env" 
