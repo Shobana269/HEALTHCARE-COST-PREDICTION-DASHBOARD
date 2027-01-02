@@ -11,7 +11,7 @@ End-to-end medical expenditure forecasting, cost-optimization, and analytics app
 - `start_app.bat`: One-command Windows launcher starting FastAPI (`:8000`), Streamlit (`:8501`), and React (`:5173`).
 
 ## Model Performance (Holdout Split)
-- **Best model:** `gradient_boosting` (`R² = 0.9749`, `RMSE = 1531.40`, `MAE = 1216.18`)
+- **Best model:** `ridge_regression` (`R² = 0.9759`, `RMSE = 1526.06`, `MAE = 1200.10`), evaluated on synthetic data
 
 ## Currency Conversion
 - The ML pipeline predicts on the dataset's numeric scale, and both Streamlit (`src/app.py`) and React (`frontend/src/App.jsx`) convert displayed amounts to Indian Rupees (`₹`) using a configurable `USD_TO_INR` rate (`93.62`).
